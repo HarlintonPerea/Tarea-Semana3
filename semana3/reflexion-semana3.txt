@@ -1,0 +1,22 @@
+Reflexión — Semana 3
+ 
+Mantener un registro de cambios en los proyectos de software usando herramientas
+como Git es fundamental porque permite conocer con exactitud qué se modificó, quién
+lo hizo y en qué momento, lo cual facilita la trazabilidad del desarrollo.
+ 
+En un proyecto real, varios desarrolladores trabajan al mismo tiempo sobre el mismo
+código. Sin Git, sería muy fácil que una persona sobrescribiera el trabajo de otra
+sin darse cuenta, generando pérdidas de información difíciles de recuperar.
+ 
+Git también funciona como una red de seguridad: si se introduce un error en el
+código, se puede revisar el historial de commits, identificar en qué cambio apareció
+el problema y volver a una versión anterior que funcionaba correctamente.
+ 
+Además, el uso de commits con mensajes descriptivos crea una documentación natural
+del proyecto. Cualquier persona que se incorpore al equipo puede entender la
+evolución del software simplemente leyendo el historial de cambios.
+ 
+En conclusión, Git no es solo una herramienta técnica; es una práctica profesional
+que mejora la organización, la colaboración y la calidad de cualquier proyecto de
+software, sin importar su tamaño o el número de personas involucradas.
+ 
